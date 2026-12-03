@@ -3413,11 +3413,11 @@
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
-      "IsWearable": true,
+      "IsWearable": false,
       "Mod": "Core",
       "BasePrice": 225,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "modactive": true
     },
     "Apparel_FlakPants": {
@@ -31977,7 +31977,7 @@
       "Mod": "Integrated Implants",
       "BasePrice": 830,
       "Category": "Bionic",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "LTS_ShoulderBeamTurret": {
