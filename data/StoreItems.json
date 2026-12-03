@@ -4647,7 +4647,7 @@
       "Mod": "Core",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "ArchotechLeg": {
@@ -24127,12 +24127,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Nyaron race",
       "BasePrice": 3000,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Nr_Stkbow": {
@@ -26152,12 +26152,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Rimsenal: Murder diversified",
       "BasePrice": 1285,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "JI_Grendel": {
@@ -51147,7 +51147,7 @@
       "Mod": "Vanilla Factions Expanded - Deserters",
       "BasePrice": 1000,
       "Category": "Misc",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "VFED_Shell_Shrapnel": {
