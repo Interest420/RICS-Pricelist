@@ -19086,13 +19086,13 @@
       "HasQuantityLimit": false,
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
-      "IsUsable": false,
+      "IsUsable": true,
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Integrated Implants",
       "BasePrice": 1200,
       "Category": "Mechtech",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "MechhiveSatelliteUplink": {
@@ -25327,12 +25327,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Rimsenal Faction Pack - Federation",
       "BasePrice": 2890,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "AD_PBomb": {
