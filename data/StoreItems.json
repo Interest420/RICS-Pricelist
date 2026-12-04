@@ -312,7 +312,7 @@
       "Mod": "Core",
       "BasePrice": 175,
       "Category": "Furniture",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "RoyalBed": {
@@ -19542,7 +19542,7 @@
       "Mod": "Integrated Implants",
       "BasePrice": 830,
       "Category": "Bionic",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Synthmarrow": {
