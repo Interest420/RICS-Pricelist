@@ -22302,7 +22302,7 @@
       "Mod": "Milira Race",
       "BasePrice": 25,
       "Category": "Manufactured",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Milira_SunLightFuel": {
@@ -22317,7 +22317,7 @@
       "Mod": "Milira Race",
       "BasePrice": 8,
       "Category": "Manufactured",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Milira_StarshipBattery": {
@@ -22362,7 +22362,7 @@
       "Mod": "Milira Race",
       "BasePrice": 2000,
       "Category": "Manufactured",
-      "Enabled": true,
+      "Enabled": false,
       "modactive": true
     },
     "Milira_SunLightFruit": {
