@@ -11547,7 +11547,7 @@
       "Mod": "Odyssey",
       "BasePrice": 30,
       "Category": "Animals",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Bluebird": {
