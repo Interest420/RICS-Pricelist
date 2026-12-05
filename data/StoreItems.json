@@ -19332,7 +19332,7 @@
       "Mod": "Integrated Implants",
       "BasePrice": 515,
       "Category": "Bionic",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "DefensiveImpaler": {
@@ -26317,12 +26317,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Rimsenal: Murder diversified",
       "BasePrice": 745,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "TE_KineticRifle": {
