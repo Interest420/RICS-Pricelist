@@ -11817,7 +11817,7 @@
       "Mod": "Odyssey",
       "BasePrice": 2000,
       "Category": "Animals",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Locust": {
@@ -22882,12 +22882,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Milira Race",
       "BasePrice": 4600,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Milira_PlasmaMG": {
@@ -48502,12 +48502,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Moyo2.0-Blood stained business",
       "BasePrice": 1660,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "Moyo2_LMRAutoCannon": {
