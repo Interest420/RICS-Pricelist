@@ -49568,11 +49568,11 @@
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
-      "IsWearable": false,
+      "IsWearable": true,
       "Mod": "Ratkin Anomaly+",
       "BasePrice": 1790,
       "Category": "Apparel",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "RA_Prophecy_CurseFlame": {
