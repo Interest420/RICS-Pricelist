@@ -19512,7 +19512,7 @@
       "Mod": "Integrated Implants",
       "BasePrice": 1495,
       "Category": "Bionic",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "HackingPortImplant": {
