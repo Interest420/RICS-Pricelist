@@ -23751,13 +23751,13 @@
       "HasQuantityLimit": false,
       "QuantityLimit": 10,
       "LimitMode": "OneStack",
-      "IsUsable": false,
+      "IsUsable": true,
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Mooloh's Mythic Framework",
       "BasePrice": 350,
       "Category": "Meals",
-      "Enabled": false,
+      "Enabled": true,
       "modactive": true
     },
     "MooMF_MythMaker": {
