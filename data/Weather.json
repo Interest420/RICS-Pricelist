@@ -9,7 +9,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Fog": {
     "DefName": "Fog",
@@ -21,7 +21,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Rain": {
     "DefName": "Rain",
@@ -33,7 +33,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "DryThunderstorm": {
     "DefName": "DryThunderstorm",
@@ -45,7 +45,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "RainyThunderstorm": {
     "DefName": "RainyThunderstorm",
@@ -57,7 +57,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "FoggyRain": {
     "DefName": "FoggyRain",
@@ -69,7 +69,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowHard": {
     "DefName": "SnowHard",
@@ -81,7 +81,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowGentle": {
     "DefName": "SnowGentle",
@@ -93,7 +93,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "BloodRain": {
     "DefName": "BloodRain",
@@ -105,7 +105,7 @@
     "Enabled": false,
     "ModSource": "Anomaly",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Windy": {
     "DefName": "Windy",
@@ -117,7 +117,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "ToxRain": {
     "DefName": "ToxRain",
@@ -129,7 +129,7 @@
     "Enabled": false,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Sandstorm": {
     "DefName": "Sandstorm",
@@ -141,7 +141,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "BlindFog": {
     "DefName": "BlindFog",
@@ -153,7 +153,7 @@
     "Enabled": false,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Overcast": {
     "DefName": "Overcast",
@@ -165,7 +165,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Blizzard": {
     "DefName": "Blizzard",
@@ -177,7 +177,7 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "TorrentialRain": {
     "DefName": "TorrentialRain",
@@ -189,7 +189,7 @@
     "Enabled": false,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "AM_Facilities": {
     "DefName": "AM_Facilities",
@@ -212,8 +212,8 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Quests Expanded - Deadlife",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "VEE_FertileRains": {
     "DefName": "VEE_FertileRains",
@@ -225,7 +225,7 @@
     "Enabled": false,
     "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "VEE_DustStorm": {
     "DefName": "VEE_DustStorm",
@@ -234,10 +234,10 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Landmarks Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "TM_HealingRainWD": {
     "DefName": "TM_HealingRainWD",
@@ -297,7 +297,7 @@
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "VEE_Swelter": {
     "DefName": "VEE_Swelter",
@@ -309,7 +309,7 @@
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "VEE_Inferno": {
     "DefName": "VEE_Inferno",
@@ -321,7 +321,7 @@
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "VEE_PsychicRain": {
     "DefName": "VEE_PsychicRain",
@@ -333,7 +333,7 @@
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "VEE_LongNight": {
     "DefName": "VEE_LongNight",
@@ -345,7 +345,7 @@
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "RA_Downpour": {
     "DefName": "RA_Downpour",
@@ -357,6 +357,6 @@
     "Enabled": false,
     "ModSource": "Ratkin Anomaly+",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   }
 }

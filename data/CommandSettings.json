@@ -320,7 +320,7 @@
     "CustomData": ""
   },
   "whatiskarma": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -830,7 +830,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"enableBody\":\"true\",\"enableHealth\":\"true\",\"enableImplants\":\"true\",\"enableGear\":\"true\",\"enableWeapon\":\"true\",\"enableKills\":\"true\",\"enableNeeds\":\"true\",\"enableRelations\":\"true\",\"enableSkills\":\"true\",\"enableStats\":\"true\",\"enableStory\":\"true\",\"enableTraits\":\"true\",\"enableWork\":\"true\",\"enableJob\":\"true\",\"enablePsycasts\":\"true\",\"enableMechs\":\"true\",\"enableGenes\":\"true\",\"enableOwned\":\"true\",\"enableDisown\":\"true\"}"
+    "CustomData": "{\"enableBody\":\"true\",\"enableHealth\":\"true\",\"enableImplants\":\"true\",\"enableGear\":\"true\",\"enableWeapon\":\"true\",\"enableKills\":\"true\",\"enableNeeds\":\"true\",\"enableRelations\":\"true\",\"enableSkills\":\"true\",\"enableStats\":\"true\",\"enableStory\":\"true\",\"enableTraits\":\"true\",\"enableWork\":\"true\",\"enableJob\":\"true\",\"enablePsycasts\":\"true\",\"enableMechs\":\"true\",\"enableGenes\":\"true\",\"enableOwned\":\"true\",\"enableDisown\":\"true\",\"enableArmor\":\"true\"}"
   },
   "leave": {
     "Enabled": true,
@@ -2445,6 +2445,26 @@
     "Label": "disable command",
     "CommandDescription": "Turn a command off. Usage: !disable command. Chat cannot turn !enable or !disable on or off. Use command settings for those.",
     "ExcludeFromPricelist": true,
+    "AllowedRaidTypes": [],
+    "AllowedRaidStrategies": [],
+    "DefaultLootBoxSize": 1,
+    "MinLootBoxSize": 1,
+    "MaxLootBoxSize": 10,
+    "CustomData": ""
+  },
+  "anomaly": {
+    "Enabled": true,
+    "CooldownSeconds": 0,
+    "Cost": 0,
+    "SupportsCost": false,
+    "PermissionLevel": "everyone",
+    "RequiresConfirmation": false,
+    "CommandAlias": "",
+    "useCommandCooldown": true,
+    "MaxUsesPerCooldownPeriod": 0,
+    "Label": "anomaly",
+    "CommandDescription": "Shows the Anomaly monolith stage and whether Anomaly staging is on",
+    "ExcludeFromPricelist": false,
     "AllowedRaidTypes": [],
     "AllowedRaidStrategies": [],
     "DefaultLootBoxSize": 1,

@@ -43,7 +43,8 @@
       "YuranXenotypeBlackSnake": 3000.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -74,7 +75,8 @@
       "YuranXenotypeBlackSnake": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": true
     }
   },
   "Arachne": {
@@ -122,7 +124,8 @@
       "Cinder_Xenotype": 1750.0,
       "Moyo2_Xenotype_Chemskin": 5000.0,
       "Moyo2_Xenotype_Depthborn": 5000.0,
-      "RK_XenoType_Ratkin": 5000.0
+      "RK_XenoType_Ratkin": 5000.0,
+      "Gremlin": 5000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -154,7 +157,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "Milian_Race": {
@@ -348,7 +352,8 @@
       "Cinder_Xenotype": 1850.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -380,7 +385,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Catgirl": {
@@ -428,7 +434,8 @@
       "Cinder_Xenotype": 1500.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -460,7 +467,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Centaur": {
@@ -506,7 +514,8 @@
       "YuranXenotype": 5000.0,
       "YuranXenotypeBlackSnake": 2625.0,
       "Cinder_Xenotype": 1750.0,
-      "RK_XenoType_Ratkin": 5000.0
+      "RK_XenoType_Ratkin": 5000.0,
+      "Gremlin": 5000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -536,7 +545,8 @@
       "YuranXenotype": false,
       "YuranXenotypeBlackSnake": false,
       "Cinder_Xenotype": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Cowgirl": {
@@ -582,7 +592,8 @@
       "YuranXenotype": 3000.0,
       "YuranXenotypeBlackSnake": 3000.0,
       "Cinder_Xenotype": 1750.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -612,7 +623,8 @@
       "YuranXenotype": false,
       "YuranXenotypeBlackSnake": false,
       "Cinder_Xenotype": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Dragon": {
@@ -660,7 +672,8 @@
       "Cinder_Xenotype": 2200.0,
       "Moyo2_Xenotype_Chemskin": 5000.0,
       "Moyo2_Xenotype_Depthborn": 5000.0,
-      "RK_XenoType_Ratkin": 5000.0
+      "RK_XenoType_Ratkin": 5000.0,
+      "Gremlin": 5000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -692,7 +705,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_ForestFairy": {
@@ -740,7 +754,8 @@
       "Cinder_Xenotype": 1800.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -772,7 +787,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Foxgirl": {
@@ -820,7 +836,8 @@
       "Cinder_Xenotype": 1500.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -852,7 +869,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Harpy": {
@@ -900,7 +918,8 @@
       "Cinder_Xenotype": 1600.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -932,7 +951,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_IceFairy": {
@@ -980,7 +1000,8 @@
       "Cinder_Xenotype": 1800.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -1012,7 +1033,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Slime": {
@@ -1060,7 +1082,8 @@
       "Cinder_Xenotype": 1800.0,
       "Moyo2_Xenotype_Chemskin": 5000.0,
       "Moyo2_Xenotype_Depthborn": 5000.0,
-      "RK_XenoType_Ratkin": 5000.0
+      "RK_XenoType_Ratkin": 5000.0,
+      "Gremlin": 5000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -1092,7 +1115,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Thrumbogirl": {
@@ -1140,7 +1164,8 @@
       "Cinder_Xenotype": 2200.0,
       "Moyo2_Xenotype_Chemskin": 5000.0,
       "Moyo2_Xenotype_Depthborn": 5000.0,
-      "RK_XenoType_Ratkin": 5000.0
+      "RK_XenoType_Ratkin": 5000.0,
+      "Gremlin": 5000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -1172,7 +1197,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "MG_Wolfgirl": {
@@ -1220,7 +1246,8 @@
       "Cinder_Xenotype": 1500.0,
       "Moyo2_Xenotype_Chemskin": 3000.0,
       "Moyo2_Xenotype_Depthborn": 3000.0,
-      "RK_XenoType_Ratkin": 3000.0
+      "RK_XenoType_Ratkin": 3000.0,
+      "Gremlin": 3000.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -1252,7 +1279,8 @@
       "Cinder_Xenotype": false,
       "Moyo2_Xenotype_Chemskin": false,
       "Moyo2_Xenotype_Depthborn": false,
-      "RK_XenoType_Ratkin": false
+      "RK_XenoType_Ratkin": false,
+      "Gremlin": false
     }
   },
   "Alien_Nyaron": {
@@ -1820,7 +1848,7 @@
       "RK_XenoType_Ratkin": 3000.0
     },
     "EnabledXenotypes": {
-      "Baseliner": false,
+      "Baseliner": true,
       "Dirtmole": false,
       "Genie": false,
       "Hussar": false,
