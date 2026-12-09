@@ -2716,8 +2716,8 @@
       "Mod": "Core",
       "BasePrice": 1,
       "Category": "Raw resources",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "Uranium": {
