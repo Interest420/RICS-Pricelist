@@ -2652,8 +2652,8 @@
       "Mod": "Core",
       "BasePrice": 1,
       "Category": "Raw resources",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "Gold": {
@@ -10044,8 +10044,8 @@
       "Mod": "Anomaly",
       "BasePrice": 9,
       "Category": "Raw resources",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "Leather_Dread": {
