@@ -348,7 +348,7 @@
       "Mod": "Core",
       "BasePrice": 880,
       "Category": "Furniture",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
