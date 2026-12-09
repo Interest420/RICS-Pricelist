@@ -6492,7 +6492,7 @@
       "Mod": "Royalty",
       "BasePrice": 400,
       "Category": "Special",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
