@@ -30204,7 +30204,7 @@
       "Mod": "Alpha Random",
       "BasePrice": 1050,
       "Category": "Loot boxes",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -30220,7 +30220,7 @@
       "Mod": "Alpha Random",
       "BasePrice": 1050,
       "Category": "Loot boxes",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -30332,7 +30332,7 @@
       "Mod": "Alpha Random",
       "BasePrice": 5000,
       "Category": "Loot boxes",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
