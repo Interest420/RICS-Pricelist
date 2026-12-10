@@ -118,13 +118,13 @@
       "HasQuantityLimit": false,
       "QuantityLimit": 150,
       "LimitMode": "OneStack",
-      "IsUsable": false,
+      "IsUsable": true,
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Core",
       "BasePrice": 70,
       "Category": "Drugs",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -2700,8 +2700,8 @@
       "Mod": "Core",
       "BasePrice": 9,
       "Category": "Raw resources",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "WoodLog": {
