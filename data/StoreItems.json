@@ -2812,8 +2812,8 @@
       "Mod": "Core",
       "BasePrice": 9,
       "Category": "Textiles",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "WoolSheep": {
