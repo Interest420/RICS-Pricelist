@@ -20604,7 +20604,7 @@
       "Mod": "Integrated Implants",
       "BasePrice": 525,
       "Category": "Bionic",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -23852,7 +23852,7 @@
       "Mod": "Milira Race",
       "BasePrice": 2000,
       "Category": "Manufactured",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -46168,11 +46168,11 @@
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
-      "IsWearable": false,
+      "IsWearable": true,
       "Mod": "Milira Race",
       "BasePrice": 285,
       "Category": "Apparel",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
