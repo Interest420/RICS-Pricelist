@@ -10588,7 +10588,7 @@
       "Mod": "Odyssey",
       "BasePrice": 1980,
       "Category": "Misc",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
