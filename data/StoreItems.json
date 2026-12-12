@@ -11452,7 +11452,7 @@
       "Mod": "Odyssey",
       "BasePrice": 1250,
       "Category": "Manufactured",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
