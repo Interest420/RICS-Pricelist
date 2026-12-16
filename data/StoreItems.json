@@ -1612,7 +1612,7 @@
       "Mod": "Core",
       "BasePrice": 4000,
       "Category": "Misc",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
