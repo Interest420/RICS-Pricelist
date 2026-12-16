@@ -3640,11 +3640,11 @@
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
-      "IsWearable": true,
+      "IsWearable": false,
       "Mod": "Core",
       "BasePrice": 225,
       "Category": "Apparel",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -54892,7 +54892,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
