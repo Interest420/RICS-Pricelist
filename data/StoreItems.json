@@ -828,7 +828,7 @@
       "Mod": "Core",
       "BasePrice": 360,
       "Category": "Furniture",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -4940,7 +4940,7 @@
       "Mod": "Core",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -23180,7 +23180,7 @@
       "Mod": "Milira Race",
       "BasePrice": 6305,
       "Category": "Production",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
