@@ -4956,7 +4956,7 @@
       "Mod": "Core",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -4972,7 +4972,7 @@
       "Mod": "Core",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15318,13 +15318,13 @@
       "HasQuantityLimit": false,
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
-      "IsUsable": false,
+      "IsUsable": true,
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Yuran race",
       "BasePrice": 45,
       "Category": "Yuran Boxes",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
