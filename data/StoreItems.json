@@ -20812,7 +20812,7 @@
       "Mod": "Integrated Implants",
       "BasePrice": 1495,
       "Category": "Bionic",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -21036,7 +21036,7 @@
       "Mod": "Integrated Implants",
       "BasePrice": 1000,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -54924,7 +54924,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 2000,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
