@@ -54828,7 +54828,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
