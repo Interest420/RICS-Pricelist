@@ -24423,12 +24423,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Milira Race",
       "BasePrice": 4600,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -30220,7 +30220,7 @@
       "Mod": "Alpha Random",
       "BasePrice": 1050,
       "Category": "Loot boxes",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -54796,7 +54796,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
