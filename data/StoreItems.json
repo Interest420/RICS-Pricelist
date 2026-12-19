@@ -284,7 +284,7 @@
       "Mod": "Core",
       "BasePrice": 310,
       "Category": "Art",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28284,7 +28284,7 @@
       "Mod": "Vanilla Furniture Expanded - Art",
       "BasePrice": 3000,
       "Category": "Art",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -28508,7 +28508,7 @@
       "Mod": "Vanilla Furniture Expanded - Art",
       "BasePrice": 295,
       "Category": "Art",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
