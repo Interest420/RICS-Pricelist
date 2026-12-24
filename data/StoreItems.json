@@ -348,7 +348,7 @@
       "Mod": "Core",
       "BasePrice": 880,
       "Category": "Furniture",
-      "Enabled": true,
+      "Enabled": false,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -8780,7 +8780,7 @@
       "Mod": "Biotech",
       "BasePrice": 700,
       "Category": "Misc",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -10044,8 +10044,8 @@
       "Mod": "Anomaly",
       "BasePrice": 9,
       "Category": "Raw resources",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "Leather_Dread": {
