@@ -24471,12 +24471,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Milira Race",
       "BasePrice": 4700,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -55820,7 +55820,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 100,
       "Category": "Manufactured",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
