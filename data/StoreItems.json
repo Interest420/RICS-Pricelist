@@ -15388,7 +15388,7 @@
       "Mod": "Yuran race",
       "BasePrice": 1000,
       "Category": "Yuran rabbit statue",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -22296,11 +22296,11 @@
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
-      "IsWearable": false,
+      "IsWearable": true,
       "Mod": "Milira Race",
       "BasePrice": 1635,
       "Category": "Apparel",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -54828,7 +54828,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
