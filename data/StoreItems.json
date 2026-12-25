@@ -2316,7 +2316,7 @@
       "Mod": "Core",
       "BasePrice": 32,
       "Category": "Manufactured",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": false,
       "modactive": true
     },
@@ -2332,7 +2332,7 @@
       "Mod": "Core",
       "BasePrice": 200,
       "Category": "Manufactured",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -15372,7 +15372,7 @@
       "Mod": "Yuran race",
       "BasePrice": 1000,
       "Category": "Yuran rabbit statue",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -54876,7 +54876,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -55916,7 +55916,7 @@
       "Mod": "Save Our Ship 2",
       "BasePrice": 4000,
       "Category": "Items",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
