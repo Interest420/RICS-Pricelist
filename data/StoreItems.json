@@ -50812,7 +50812,7 @@
       "Mod": "Moyo2.0-Blood stained business",
       "BasePrice": 1100,
       "Category": "Bionic",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -51068,7 +51068,7 @@
       "Mod": "Moyo2.0-Blood stained business",
       "BasePrice": 1200,
       "Category": "Mechs",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
