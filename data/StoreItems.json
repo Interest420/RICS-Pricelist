@@ -2812,8 +2812,8 @@
       "Mod": "Core",
       "BasePrice": 9,
       "Category": "Textiles",
-      "Enabled": true,
-      "AllowForMaterial": true,
+      "Enabled": false,
+      "AllowForMaterial": false,
       "modactive": true
     },
     "WoolSheep": {
@@ -4940,7 +4940,7 @@
       "Mod": "Core",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -4972,7 +4972,7 @@
       "Mod": "Core",
       "BasePrice": 2800,
       "Category": "Archotech",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
