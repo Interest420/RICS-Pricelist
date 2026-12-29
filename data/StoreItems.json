@@ -2684,8 +2684,8 @@
       "Mod": "Core",
       "BasePrice": 2,
       "Category": "Raw resources",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "Plasteel": {
@@ -2732,8 +2732,8 @@
       "Mod": "Core",
       "BasePrice": 6,
       "Category": "Raw resources",
-      "Enabled": false,
-      "AllowForMaterial": false,
+      "Enabled": true,
+      "AllowForMaterial": true,
       "modactive": true
     },
     "Jade": {
@@ -2748,8 +2748,8 @@
       "Mod": "Core",
       "BasePrice": 5,
       "Category": "Raw resources",
-      "Enabled": true,
-      "AllowForMaterial": true,
+      "Enabled": false,
+      "AllowForMaterial": false,
       "modactive": true
     },
     "Cloth": {
@@ -11719,12 +11719,12 @@
       "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
-      "IsEquippable": false,
+      "IsEquippable": true,
       "IsWearable": false,
       "Mod": "Odyssey",
       "BasePrice": 1160,
       "Category": "Weapon",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
