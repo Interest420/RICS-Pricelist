@@ -2364,7 +2364,7 @@
       "Mod": "Core",
       "BasePrice": 2,
       "Category": "Manufactured",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
