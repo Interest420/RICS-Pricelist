@@ -5896,11 +5896,11 @@
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
-      "IsWearable": false,
+      "IsWearable": true,
       "Mod": "Core",
       "BasePrice": 1200,
       "Category": "Apparel",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
@@ -51052,7 +51052,7 @@
       "Mod": "Moyo2.0-Blood stained business",
       "BasePrice": 1200,
       "Category": "Mechs",
-      "Enabled": false,
+      "Enabled": true,
       "AllowForMaterial": true,
       "modactive": true
     },
